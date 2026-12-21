@@ -1,5 +1,8 @@
 # MNIST Denoising Autoencoder Web App
 
+live demo: https://mnist-autoencoder-app-gjvjrgfrparqia6rvm3iwh.streamlit.app
+
+
 An interactive Streamlit web application powered by a trained TensorFlow/Keras Convolutional Denoising Autoencoder on the MNIST grayscale digit dataset (28x28x1).
 
 Users can draw a digit, upload an image, or pick a built-in sample digit, adjust the noise level in real time, and inspect how effectively the autoencoder reconstructs the clean image.
